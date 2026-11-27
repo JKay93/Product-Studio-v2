@@ -3,3 +3,8 @@
 Add the four user-approved captions verbatim to the development case after Challenge. Use four original, simple geometric animations that retain meaning at rest. Verify both case entry paths, responsive layout, motion handling, existing checks and production exclusion. Opening and studio styling stay in scope only for regression checks. Builder implements, reviewer audits, root verifies and delivers the accepted preview. No open questions.
 
 Accepted in portfolio main at c35b769. Source reviewed independently, Challenge heading cascade corrected, process label verified at 16px. Direct-link desktop/mobile and embedded dialog replay checked in browser. Astro check, six tests and five-page build passed, development preview excluded from production. Reference was the four small marks on Telemyr’s Capeesh case. Final wording is recorded in portfolio AGENTS.md. Work complete.
+
+
+## Heading alignment and motion studies
+
+Matched Challenge and Process via one shared label style in portfolio/main cf5e458. Builder `/root/match_process_label` (gpt-6.1-sol, low, fork none) and reviewer `/root/verify_motion_headers` (gpt-6.1-sol, medium, fork none), requested routes from 77d3fc3b200a99e66f1b17bebd1dd67d2889f354. Check, six tests and build passed. Reviewer verified identical 12px Consolas labels on desktop and mobile. Compared twelve replayable animations across Tidal ink, Paper mechanisms and Route drawings in chat; all four approved captions retained. Verified all twelve replay and return to rest in Chrome. Motion changes in the portfolio await the user's selection.
