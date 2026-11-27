@@ -8,3 +8,8 @@ Accepted in portfolio main at c35b769. Source reviewed independently, Challenge 
 ## Heading alignment and motion studies
 
 Matched Challenge and Process via one shared label style in portfolio/main cf5e458. Builder `/root/match_process_label` (gpt-6.1-sol, low, fork none) and reviewer `/root/verify_motion_headers` (gpt-6.1-sol, medium, fork none), requested routes from 77d3fc3b200a99e66f1b17bebd1dd67d2889f354. Check, six tests and build passed. Reviewer verified identical 12px Consolas labels on desktop and mobile. Compared twelve replayable animations across Tidal ink, Paper mechanisms and Route drawings in chat; all four approved captions retained. Verified all twelve replay and return to rest in Chrome. Motion changes in the portfolio await the user's selection.
+
+
+## Approved Quiet Outline integration
+
+The user selected the studio’s Quiet Outline mark in project colours. Apply the accepted teal mock to the NavDeck development case, preserving the four captions, shared section labels, four-column desktop and responsive mobile grid. Verify automatic looping, pause, reduced motion, both entry paths, and production exclusion. Builder `/root/bake_quiet_loops` (gpt-6.1-sol, low, fork none), requested route 77d3fc3b200a99e66f1b17bebd1dd67d2889f354. Implementation in progress; independent review and repository delivery follow. No open questions.
