@@ -19,3 +19,5 @@ Accepted in portfolio/main at 27e282c. The four looping images and four stills m
 ## Process background and control refinement
 
 Match Process to the surrounding Challenge white including all animated and static image edges. Remove the visible pause control at the user’s request. Acceptance checks cover automatic playback, reduced-motion stills, direct and embedded layouts and project checks. Builder `/root/process_white` (gpt-6.1-sol, low, isolated) assigned per route 77d3fc3b200a99e66f1b17bebd1dd67d2889f354. Review and delivery pending.
+
+Accepted and pushed in portfolio/main c854518. Process inherits Challenge white (#fafbf5); all GIF frames and static image edges match, with original loop timing preserved. Visible pause control removed. Check, six tests and build passed. Reviewer `/root/review_white` (gpt-6.1-sol, medium, isolated, same routing hash) verified direct and embedded layouts, mobile wrapping, and absence of controls. Reduced-motion rendering verified at 390px. Complete; no pending work.
