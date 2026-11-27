@@ -1,3 +1,3 @@
 # Jaykay.space current run
 
-[NavDeck process section](runs/2026-11-28-navdeck-process.md) complete in portfolio/main c854518. Project-coloured Quiet Outline loops share the Challenge background with automatic reduced-motion stills. [Development preview](http://127.0.0.1:4321/previews/case-study/navdeck/#process).
+[NavDeck Field notes](runs/2026-11-28-navdeck-field-notes.md) complete on portfolio/main at 49f21d9. [Key findings preview](http://127.0.0.1:4321/previews/case-study/navdeck/#key-findings).
