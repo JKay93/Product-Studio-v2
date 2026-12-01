@@ -1,3 +1,3 @@
 # Jaykay.space current run
 
-[NavDeck Solution](runs/2026-11-28-navdeck-solution.md) complete on portfolio/main at ff0da39. [Preview Solution](http://127.0.0.1:4321/previews/case-study/navdeck/#solution).
+[NavDeck dashboard reveal](runs/2026-12-01-navdeck-dashboard.md) complete on portfolio/main at 31607a0. [Open Solution](http://127.0.0.1:4321/previews/case-study/navdeck/#solution).

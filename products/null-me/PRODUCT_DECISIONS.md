@@ -80,3 +80,5 @@ User requests a complete first version using discussed facts, preserving existin
 
 ## Selective visual NavDeck experiment — 16 November 2026
 User calls the first case too wordy, requests actual review of Josue's Billy project, then authorizes trying the proposed visual direction. Keep site identity/header/fonts/colours and portfolio landing. NavDeck body may change to conciseintro, labelledconceptual reconstruction, two shortdecisions and compactoutcome/credits. No originalscreenshotclaim or fabricatedmetrics. This is a preview for userfeedback; UUTalk and mainstudio unchanged. No publicrelease.
+
+On 1 December, Jing Kang approved the image-local off-white panel reveal for the populated dashboard following NavDeck Solution. See [delivery record](runs/2026-12-01-navdeck-dashboard.md).
