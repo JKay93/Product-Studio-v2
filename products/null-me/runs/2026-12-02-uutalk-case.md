@@ -31,3 +31,5 @@ Delivered on portfolio/main at d4889b0. Direct desktop and mobile portfolio over
 ac62a9c removes Replay and the desktop/mobile label on request. The linked mobile design credit and automatic entrance remain. Builder and reviewer checked the cleanup. Verified the button is absent, the caption contains only the linked credit, and the desktop, mobile overlay and reduced-motion views work. Six tests and build passed. Pushed to portfolio/main.
 
 Cyberbot Impact revision. Replace the historical comparisons with the two approved platform figures and the dashboard’s 90-day active-user trend. Acceptance covers fidelity to the screenshot, clear timeframe and attribution, and legibility on both portfolio routes at desktop and mobile widths. No change to the adjacent showcase or its credit.
+
+Completed the Cyberbot Impact update in portfolio commit `4364e56` on main. Verified the two platform figures and the traced chart in the desktop case and mobile overlay. Check, six tests and build passed.
