@@ -9,3 +9,5 @@ Prepare a complete readable B2C portfolio draft at the existing UUTalk preview. 
 5432893 updates the approved UUTalk opening headline. Confirmed two lines at 390px and 1280px, check/build and review passed.
 
 96c7557 adds the approved NavDeck-style parallax to UUTalk with its own blue message layers, role reveal, and Challenge handoff. Desktop and mobile direct, overlay close/reopen, reverse scroll, reduced-motion and no-JS flows verified. Independent review and Astro checks/build passed.
+
+e1fdfb8 anchors UUTalk’s opening art below its headline and shares NavDeck’s five-panel entry and reverse exit. Verified 55px initial clearance at 1006×1086 and 40px at 390×844; both strips use matching five-panel timing and restore focus. Reduced motion skips the panels. Review/check/build passed.
