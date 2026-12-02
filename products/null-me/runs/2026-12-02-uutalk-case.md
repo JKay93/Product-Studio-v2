@@ -5,3 +5,5 @@ Prepare a complete readable B2C portfolio draft at the existing UUTalk preview. 
 26cd47c applies the palette from UUTalk’s public stylesheet and shares the four original studio animations across both studies. Browser checks confirmed animated blue UUTalk and teal NavDeck frames, static mobile reduced-motion art and working overlay. Independent review passed after using deep blue for strip text contrast.
 
 0d8eb97 refocuses the copy on consumer messaging and calling across the full tenure. The desktop revamp is a supporting detail. Browser checked at 390px, all four process marks visible, animation changes frames in default mode and switches to stills with reduced motion. Build, checks and independent review passed.
+
+5432893 updates the approved UUTalk opening headline. Confirmed two lines at 390px and 1280px, check/build and review passed.
