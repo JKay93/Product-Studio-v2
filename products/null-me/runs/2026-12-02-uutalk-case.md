@@ -13,3 +13,5 @@ Prepare a complete readable B2C portfolio draft at the existing UUTalk preview. 
 e1fdfb8 anchors UUTalk’s opening art below its headline and shares NavDeck’s five-panel entry and reverse exit. Verified 55px initial clearance at 1006×1086 and 40px at 390×844; both strips use matching five-panel timing and restore focus. Reduced motion skips the panels. Review/check/build passed.
 
 8984fb5 replaces the UUTalk message rectangles with the shared NavDeck wave opening. Canvas contour positions matched baseline at three scroll positions on 1006×1086 and 390×844, including UUTalk from its tile on desktop. Existing process/story spacing and title anchor preserved; independent QA, checks and build passed.
+
+366f529 raises the UUTalk opening waves by 15% of stage height. Measured 164px higher at 1006×1094 and 126px higher at 390×844. Wide-landscape headline spacing preserves clearance. Build/check and independent review passed.
