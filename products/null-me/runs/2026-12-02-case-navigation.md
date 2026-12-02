@@ -1,3 +1,3 @@
 # Case study navigation
 
-Integrate the approved sticky studio link and close control, restore originating position and reverse entry for in-portfolio visits, with a Selected work fallback on shared URLs. Verify both projects, mobile, desktop, reduced motion and history. In progress.
+Complete on portfolio/main ca101a6. Shared sticky studio link and accessible close control in both portfolio case views. Direct close uses Selected work. Overlay close reverses project transition (NavDeck panels retract to strip), restores scroll and focus, supports reduced motion. Desktop/mobile browser checks passed for direct and overlay paths, studio links, quick Back/Forward, Escape and reload. Independent review passed; Astro check, six tests and build passed. Builder /root/folded_ending and reviewer /root/folded_ending_qa.
