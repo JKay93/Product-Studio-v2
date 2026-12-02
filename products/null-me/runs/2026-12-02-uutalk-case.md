@@ -19,3 +19,5 @@ e1fdfb8 anchors UUTalk’s opening art below its headline and shares NavDeck’s
 311c7a1 applies the raised wave height to both projects and removes the name/role bylines from their opening title rows. Verified both titles and matching rendered crest positions at three viewport sizes. Check, build and independent review passed.
 
 c8e5d17 keeps only Digital Product Manager in UUTalk’s wave credit. Verified rendered role list, checks and review passed.
+
+d89d734 updates Selected work and the case heading to Cyberbot. The role sentence introduces UUTalk as its consumer messaging app. Build and tests passed.
