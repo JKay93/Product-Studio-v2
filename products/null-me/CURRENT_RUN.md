@@ -1,3 +1,3 @@
 # Jaykay.space current run
 
-[UUTalk consumer case study](runs/2026-12-02-uutalk-case.md) complete on portfolio/main at 311c7a1. [Preview for editorial review](http://127.0.0.1:4321/previews/case-study/uutalk/).
+[UUTalk consumer case study](runs/2026-12-02-uutalk-case.md) complete on portfolio/main at c8e5d17. [Preview for editorial review](http://127.0.0.1:4321/previews/case-study/uutalk/).
