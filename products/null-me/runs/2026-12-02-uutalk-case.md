@@ -15,3 +15,5 @@ e1fdfb8 anchors UUTalk’s opening art below its headline and shares NavDeck’s
 8984fb5 replaces the UUTalk message rectangles with the shared NavDeck wave opening. Canvas contour positions matched baseline at three scroll positions on 1006×1086 and 390×844, including UUTalk from its tile on desktop. Existing process/story spacing and title anchor preserved; independent QA, checks and build passed.
 
 366f529 raises the UUTalk opening waves by 15% of stage height. Measured 164px higher at 1006×1094 and 126px higher at 390×844. Wide-landscape headline spacing preserves clearance. Build/check and independent review passed.
+
+311c7a1 applies the raised wave height to both projects and removes the name/role bylines from their opening title rows. Verified both titles and matching rendered crest positions at three viewport sizes. Check, build and independent review passed.
