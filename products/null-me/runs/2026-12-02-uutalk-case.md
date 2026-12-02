@@ -7,3 +7,5 @@ Prepare a complete readable B2C portfolio draft at the existing UUTalk preview. 
 0d8eb97 refocuses the copy on consumer messaging and calling across the full tenure. The desktop revamp is a supporting detail. Browser checked at 390px, all four process marks visible, animation changes frames in default mode and switches to stills with reduced motion. Build, checks and independent review passed.
 
 5432893 updates the approved UUTalk opening headline. Confirmed two lines at 390px and 1280px, check/build and review passed.
+
+96c7557 adds the approved NavDeck-style parallax to UUTalk with its own blue message layers, role reveal, and Challenge handoff. Desktop and mobile direct, overlay close/reopen, reverse scroll, reduced-motion and no-JS flows verified. Independent review and Astro checks/build passed.
