@@ -21,3 +21,5 @@ e1fdfb8 anchors UUTalk’s opening art below its headline and shares NavDeck’s
 c8e5d17 keeps only Digital Product Manager in UUTalk’s wave credit. Verified rendered role list, checks and review passed.
 
 d89d734 updates Selected work and the case heading to Cyberbot. The role sentence introduces UUTalk as its consumer messaging app. Build and tests passed.
+
+9ea3160 saves the approved Challenge, Process and Key findings revisions and replaces Solution with Decisions in practice between findings and Impact. Four approved entries match the mockup. Direct preview verified in desktop two-column and 390px single-column layouts. Original anchor retained. Checks, six tests, build and independent review passed. Reused folded_ending and folded_ending_qa.
