@@ -33,3 +33,5 @@ ac62a9c removes Replay and the desktop/mobile label on request. The linked mobil
 Cyberbot Impact revision. Replace the historical comparisons with the two approved platform figures and the dashboard’s 90-day active-user trend. Acceptance covers fidelity to the screenshot, clear timeframe and attribution, and legibility on both portfolio routes at desktop and mobile widths. No change to the adjacent showcase or its credit.
 
 Completed the Cyberbot Impact update in portfolio commit `4364e56` on main. Verified the two platform figures and the traced chart in the desktop case and mobile overlay. Check, six tests and build passed.
+
+Superseded the chart at the owner’s request. Cyberbot Impact now uses two dashboard figures only, 6k average daily active users over 90 days and 53,322 registered at capture. Desktop, mobile, checks and build passed. Delivered in `680a6c2`.
