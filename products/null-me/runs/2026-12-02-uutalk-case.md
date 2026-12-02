@@ -1,3 +1,5 @@
 # UUTalk consumer case study
 
 Prepare a complete readable B2C portfolio draft at the existing UUTalk preview. Match NavDeck’s editorial structure, retain direct/overlay navigation and local-only visibility, accurately attribute platform scale and distinguish the group-call proposal from release evidence. Builder implements, QA independently checks, orchestrator verifies desktop/mobile and delivers. Complete on portfolio/main 3e5a270. Verified in Chromium at 1280px and 390px: all six sections, direct + overlay, close, folds, no overflow or JS errors. Noindex and development-only route preserved. Check, six tests and build passed. Independent QA passed. Opened in the in-app browser for editorial review. Builder /root/folded_ending and reviewer /root/folded_ending_qa reused, routing revision 77d3fc3b200a99e66f1b17bebd1dd67d2889f354.
+
+26cd47c applies the palette from UUTalk’s public stylesheet and shares the four original studio animations across both studies. Browser checks confirmed animated blue UUTalk and teal NavDeck frames, static mobile reduced-motion art and working overlay. Independent review passed after using deep blue for strip text contrast.
