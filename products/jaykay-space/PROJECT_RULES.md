@@ -14,6 +14,6 @@ Use the shared Product Studio workflow, role routing and independent review. Rea
 
 ## Sign-off and delivery
 
-“Looks good, let’s move on” or “now let’s do this” clears the preceding finished item when Jing Kang moves to the next task. An explicit rejection, outstanding requested fix, or pause keeps that item open. A revisit is a new change to the accepted version. Avoid a second sign-off request.
+Use judgment to recognise sign-off from the conversation and the state of the work. When the requested changes are complete and Jing Kang clearly turns to the next item, treat the finished item as cleared. No particular wording or additional confirmation is needed. While an item is still open, stay with it. If a blocker requires a detour, keep the original item open in its handoff, resolve the blocker, and return to it before starting unrelated work.
 
 At that checkpoint, update the affected current instructions, decision or design notes and handoff in the same change cycle. Replace obsolete guidance at its source; preserve historical decisions in dated runs or Git history. Run the applicable checks, including the user-visible behaviour or preview route that changed, and get independent review. Commit only the cleared work and push it to its verified repository before taking up the next item. Verify the remote revision and record it in the handoff. If delivery fails, record the blocker and report the actual state. A push to GitHub does not authorise a production deployment.
