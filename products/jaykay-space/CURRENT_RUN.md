@@ -1,3 +1,11 @@
-# Jaykay.space current run
+# Jaykay.space handoffs
 
-[Project folder rename](runs/2026-12-04-project-folder.md). Future chats should use the project key "jaykay-space". The [previous website handoff](runs/2026-12-02-uutalk-case.md) and the local website working copy provide the starting point for the next website task.
+Read [project rules](PROJECT_RULES.md) first, then the row for the work you are resuming.
+
+| Work | Latest handoff |
+| --- | --- |
+| Main space | [Studio navigation and About](runs/2026-12-04-cleared-website.md#main-space) |
+| Professional portfolio | [Contact links and project banners](runs/2026-12-04-cleared-website.md#professional-portfolio) |
+| Project governance | [Jaykay workflow and sign-off](runs/2026-12-04-jaykay-rules.md) |
+
+Add an app row when work on its first task begins.
