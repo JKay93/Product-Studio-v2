@@ -1,4 +1,4 @@
-<!-- studio {"id":"null-me:decision:product","scope":"null-me","type":"decision","status":"approved"} -->
+<!-- studio {"id":"null-me:decision:product","scope":"jaykay-space","type":"decision","status":"approved"} -->
 # Jaykay.space approved direction
 
 User-approved scope through 11 November 2026:
@@ -10,8 +10,8 @@ User-approved scope through 11 November 2026:
 - Journey: landing > project collection/details/status/metrics > Go to app > subdomain application.
 - Minimal, simple navigation; user-facing home targets no scrolling, but allow overflow for accessibility/small screens. Other pages scroll normally.
 - Earlier studio scrapped projects excluded. Never invent launches/users/metrics/testimonials/screenshots or domain ownership.
-- Canonical harness/continuity stay Product-Studio-v2 on GitHub. Keep legacy continuity slug products/null-me and folder Portfolio/null.me for now; do not duplicate/move merely for branding.
-- Main source destination private JKay93/portfolio. Accepted work delivered under standing repository authority.
+- Canonical harness/continuity stay Product-Studio-v2 on GitHub. The project folder is products/jaykay-space/ and the display name is Jaykay.space.
+- Main source destination private JKay93/jaykay-space. Accepted work delivered under standing repository authority.
 
 Current slice: implement visual design, functional navigation, local desktop/mobile verification and show live preview. User intends domain purchase tonight; hosting/public launch remain subsequent, not selected. No paid services/accounts/databases/analytics or actual independent apps part of this slice.
 
