@@ -14,3 +14,12 @@ Start the standalone ZeroKM map in `JKay93/jaykay-space`, scoped to `projects/ze
 ## Decisions and open work
 
 Use TypeScript and Canvas with projected 3D route coordinates. Simulated input is for map review. Keep app-local styles and code, produce no listing in the Playground directory. New questions and test evidence pending. Next action is Builder dispatch.
+
+## Checkpoint
+
+Private prototype branch: `JKay93/jaykay-space` `codex/zerokm-stadium`. Initial candidate `5a301a4c1df20c9f3d308137a95eda98c21eb61e` includes a standalone HTML preview, TypeScript route geometry, Canvas renderer, template, and tests. The model and embedded script completed all eight station transitions and crossed the finish stripe in simulated 840 × 440 and 350 × 300 viewports. Initial independent review reproduced behavior using test doubles. Visual polish and a floating-point test tolerance correction are in progress. The terminal and in-app browser fail to launch because the Windows workspace permission profile contains incompatible Linux paths. Real browser/device coverage remains outstanding.
+
+| Role | Dispatch | Requested route | Routing blob | Actual activation |
+| --- | --- | --- | --- | --- |
+| Builder | `/root/stadium_builder` | GPT-6.1 Sol low, isolated | `77d3fc3b200a99e66f1b17bebd1dd67d2889f354` | Unknown |
+| Independent reviewer | `/root/stadium_review` | GPT-6.1 Sol medium, isolated | `77d3fc3b200a99e66f1b17bebd1dd67d2889f354` | Unknown |
