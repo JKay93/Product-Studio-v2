@@ -2,22 +2,18 @@
 
 ## Goal and acceptance
 
-Start the standalone ZeroKM map in `JKay93/jaykay-space`, scoped to `projects/zerokm/`. Match the approved flat isometric graphite and amber direction. Draw eight stations and a finish stripe on the home straight. Keep the oval continuous and omit seating and exterior architecture. Provide a responsive, interactive simulation demonstrating running, station entry, station exit and the finish, with accessible controls. Verify an interactive desktop layout and a phone-size layout, browser behaviour and a separate review before acceptance. Real-time pose detection, leaderboard, seasons and launch are outside this first slice.
+Start the standalone ZeroKM course map in `JKay93/jaykay-space` under `projects/zerokm/`. Use a flat graphite and amber isometric course inspired by the National Stadium's athletics track, with eight numbered stations and a finish stripe across the home straight. Keep the oval continuous and omit seating, roof, and exterior terrain. Provide a responsive simulation showing moving laps, station entry and exit, and the finish. Verify desktop and phone views, browser behavior, and an independent review before acceptance.
 
-## Tasks
+## Outcomes and evidence
 
-- ZK-01 Orchestrator: confirm project boundaries, choose renderer and open run. Desktop terminal rejects the Windows sandbox configuration before starting a process. Use the verified private GitHub repository and a private candidate or preview when available.
-- ZK-02 Builder: implement and run focused checks. Pending.
-- ZK-03 Reviewer: independently review candidate and check evidence. Pending.
-- ZK-04 Orchestrator: record evidence and delivery state. Pending.
+- ZK-01 Setup complete. The application stays in `projects/zerokm/`; the website, other apps and the Playground directory have no candidate changes.
+- ZK-02 Implementation complete on private branch `codex/zerokm-stadium` at verified head `8b15e46d42dca529ff4133586edc3f410511ae4d`. `projects/zerokm/index.html` is a self-contained preview. The TypeScript model owns the 3D coordinates and race state; the Canvas 2D renderer projects them to the flat isometric view.
+- ZK-03 Independent review partial. The final standalone HTML matches the source, checked behavior visits 01–08 in order, station arrival pauses, the runner finishes across the home-straight stripe only after 08, and play/pause, step, reset, keyboard and reduced-motion states pass with test doubles. Orchestrator verified rendering and geometry at 840 × 440 and 350 × 300 simulated canvas sizes; the software renderer is not browser evidence. [GitHub Check run](https://github.com/JKay93/jaykay-space/actions/runs/48029304484) passed the root check and build.
+- ZK-04 Candidate available on the private branch. Formal acceptance and merge are pending real browser checks. No production publication.
 
 ## Decisions and open work
 
-Use TypeScript and Canvas with projected 3D route coordinates. Simulated input is for map review. Keep app-local styles and code, produce no listing in the Playground directory. New questions and test evidence pending. Next action is Builder dispatch.
-
-## Checkpoint
-
-Private prototype branch: `JKay93/jaykay-space` `codex/zerokm-stadium`. Initial candidate `5a301a4c1df20c9f3d308137a95eda98c21eb61e` includes a standalone HTML preview, TypeScript route geometry, Canvas renderer, template, and tests. The model and embedded script completed all eight station transitions and crossed the finish stripe in simulated 840 × 440 and 350 × 300 viewports. Initial independent review reproduced behavior using test doubles. Visual polish and a floating-point test tolerance correction are in progress. The terminal and in-app browser fail to launch because the Windows workspace permission profile contains incompatible Linux paths. Real browser/device coverage remains outstanding.
+The first implementation consumes simulated movement. Camera, exercise detection, seasons and leaderboard belong to later increments. No open design question is needed for this checkpoint. Windows terminal and in-app browser startup are blocked by incompatible non-Windows permission paths in the current host profile. On resumption, open the same standalone HTML in real desktop and phone browsers and exercise layout, controls, keyboard/touch, and motion. Reconcile the branch and refresh the same review checkpoint before accepting or merging.
 
 | Role | Dispatch | Requested route | Routing blob | Actual activation |
 | --- | --- | --- | --- | --- |
