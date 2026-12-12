@@ -12,6 +12,9 @@ Jing Kang approved a conditional extra camera frame for an established jog with 
 
 User override for both existing agents is GPT-6.2 Sol high. Routing SHA-256 `737E1E9BD37C54C82639D5D708B4AE2DB0D83C0C4E44ED97AFC97D98B0AF9637`. Actual activation, usage and cost are unknown.
 
-## Status
+## Checkpoint
 
-Implementation and paired replay next. No open product decisions. Cadence calibration and race integration remain separate.
+- J23.1 · `/root/jog_state_builder` added an expiring one-frame allowance for fresh opposing leg motion. A late frame captured before the original deadline can arrive without consuming the next opportunity to confirm the jog.
+- J23.2 · In 600 simulations using rounding uncertainty from one guide, the old display paused in 265 cases. The first corrected version stayed active in all 600. A separate timing sweep found 30 late-delivery failures among 512 cases. Using capture time to classify those frames removed all 30. A larger scale perturbation still left some gaps. Earlier stop guides were unchanged.
+- J23.3 · `/root/jog_state_qa` found a remaining edge case when one knee was visible at the end of a wait. The builder has corrected the expiry check. Independent confirmation, reporting and final regressions are in progress.
+- J23.4 · Final preview and delivery pending. No open product decisions.
