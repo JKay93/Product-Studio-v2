@@ -1,4 +1,4 @@
-<!-- studio {"id":"jaykay-space:run:2026-12-13-zerokm-pace","scope":"jaykay-space","type":"run","status":"active","links":[{"relation":"requires","target":"jaykay-space:rule:project-work"}]} -->
+<!-- studio {"id":"jaykay-space:run:2026-12-13-zerokm-pace","scope":"jaykay-space","type":"run","status":"completed","links":[{"relation":"requires","target":"jaykay-space:rule:project-work"}]} -->
 # ZeroKM jogging pace · 13 December 2026
 
 ## Goal and acceptance criteria
@@ -12,9 +12,13 @@ Jing Kang approved separating evidence of jogging from evidence of speed after t
 
 The user requested GPT-6.2 Sol high for both existing agents. Routing SHA-256 `737E1E9BD37C54C82639D5D708B4AE2DB0D83C0C4E44ED97AFC97D98B0AF9637`. Actual activation, usage and cost are unknown.
 
-## Checkpoint
+## Outcomes and decisions
 
-- J22.1 · `/root/jog_state_builder` separated display speed updates from evidence that keeps jogging active. The first candidate requires repeated leg timing and holds speed between updates.
-- J22.2 · In paired checks on the first candidate, the latest guide reconstruction went from nine speed increases after the cue to zero. In 24 controlled freezes with recorded upper-body motion, 16 became faster on revision 21 and zero became faster on the candidate. All 64 public runs kept their start, movement and stop results. One 15 fps sampling of the original home video exposed a pause of about 640 ms in the final jog on both versions. This differs from earlier uninterrupted samples.
-- J22.3 · `/root/jog_state_qa` found a sustained slowdown that left the displayed pace high at some frame rates. Builder is checking fresh timing for lower speed without weakening acceleration checks.
-- J22.4 · Final review, regression, preview and delivery pending. No open product decision.
+- J22.1 · `/root/jog_state_builder` completed the standalone display and report. Repeated turn timing and a later confirming pose can raise speed. Weak support holds it. Raw cadence, observed cycles and movement transitions remain separate. The report records starts, holds and fresh timing.
+- J22.2 · In paired reconstruction of the latest guide, increases after the second cue fell from nine to zero. The brief jog stayed at 0.70×. In 24 planted-leg trials with recorded upper-body motion, 16 accelerated before and none did after. All stopped within 316 ms. All 64 public replays preserved movement timing and the four edited fast sections sped up. In the supplied video there were no new interruptions, with a 640 ms pause in both versions in one 15 fps sampling. See [replay results and limits](https://github.com/JKay93/jaykay-space/blob/2d08946b0539f81530cfc94329975cc64d9d5f3b/projects/zerokm/MOVEMENT-RUN.md#revision-22-separates-jogging-from-speed-changes). No private recordings, poses or report traces added to Git.
+- J22.3 · Independent reviewer `/root/jog_state_qa` identified missed slowdowns and acceleration from a brief disturbance. The corrected version passed focused tests at 5, 9.2 and 15 fps. Final QA passed detector `00E503D2`, tracker `86C0C17C` and both handoff regressions in `4FCFEE2C`.
+- J22.4 · Orchestrator accepted after the full check, build, station and mini-circuit replays, desktop and phone layout checks, local CPU probe with camera off and served file verification. Verified private [codex/zerokm-foundation at 2d08946](https://github.com/JKay93/jaykay-space/commit/2d08946b0539f81530cfc94329975cc64d9d5f3b) after push. No merge or deployment.
+
+## Remaining checks
+
+No open scope decisions. A sustained normal, faster, then slower jog is the most informative next live check. Very brief or weak input can hold the starting speed. Some synthetic disturbances still caused a single capped adjustment. The lab tops out at 15 fps and one diagnostic 30 fps pattern missed a slowdown. The pre-existing interruption and physical cadence calibration remain separate.
